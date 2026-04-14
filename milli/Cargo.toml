@@ -19,7 +19,7 @@ bytemuck = { version = "1.16.1", features = ["extern_crate_alloc"] }
 byteorder = "1.5.0"
 charabia = { version = "0.9.0", default-features = false }
 concat-arrays = "0.1.2"
-crossbeam-channel = "0.5.13"
+crossbeam-channel = "0.5.15"
 deserr = "0.6.2"
 either = { version = "1.13.0", features = ["serde"] }
 flatten-serde-json = { path = "../flatten-serde-json" }
@@ -54,7 +54,7 @@ smallvec = "1.13.2"
 smartstring = "1.0.1"
 tempfile = "3.10.1"
 thiserror = "1.0.61"
-time = { version = "0.3.36", features = [
+time = { version = "0.3.47", features = [
     "serde-well-known",
     "formatting",
     "parsing",
@@ -81,7 +81,7 @@ tiktoken-rs = "0.5.9"
 liquid = "0.26.6"
 rhai = { version = "1.19.0", features = ["serde", "no_module", "no_custom_syntax", "no_time", "sync"] }
 arroy = "0.4.0"
-rand = "0.8.5"
+rand = "0.9.3"
 tracing = "0.1.40"
 ureq = { version = "2.10.0", features = ["json"] }
 url = "2.5.2"
@@ -94,7 +94,7 @@ insta = "1.39.0"
 maplit = "1.0.2"
 md5 = "0.7.0"
 meili-snap = { path = "../meili-snap" }
-rand = { version = "0.8.5", features = ["small_rng"] }
+rand = { version = "0.9.3", features = ["small_rng"] }
 
 [features]
 all-tokenizations = [
