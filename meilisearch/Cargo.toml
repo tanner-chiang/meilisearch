@@ -35,9 +35,9 @@ byte-unit = { version = "5.1.4", default-features = false, features = [
     "byte",
     "serde",
 ] }
-bytes = "1.6.0"
+bytes = "1.11.1"
 clap = { version = "4.5.9", features = ["derive", "env"] }
-crossbeam-channel = "0.5.13"
+crossbeam-channel = "0.5.15"
 deserr = { version = "0.6.2", features = ["actix-web"] }
 dump = { path = "../dump" }
 either = "1.13.0"
@@ -50,7 +50,7 @@ index-scheduler = { path = "../index-scheduler" }
 indexmap = { version = "2.2.6", features = ["serde"] }
 is-terminal = "0.4.12"
 itertools = "0.13.0"
-jsonwebtoken = "9.3.0"
+jsonwebtoken = "10.3.0"
 lazy_static = "1.5.0"
 meilisearch-auth = { path = "../meilisearch-auth" }
 meilisearch-types = { path = "../meilisearch-types" }
@@ -65,7 +65,7 @@ permissive-json-pointer = { path = "../permissive-json-pointer" }
 pin-project-lite = "0.2.14"
 platform-dirs = "0.3.0"
 prometheus = { version = "0.13.4", features = ["process"] }
-rand = "0.8.5"
+rand = "0.9.3"
 rayon = "1.10.0"
 regex = "1.10.5"
 reqwest = { version = "0.12.5", features = [
@@ -83,23 +83,23 @@ siphasher = "1.0.1"
 slice-group-by = "0.3.1"
 static-files = { version = "0.2.4", optional = true }
 sysinfo = "0.30.13"
-tar = "0.4.41"
+tar = "0.4.45"
 tempfile = "3.10.1"
 thiserror = "1.0.61"
-time = { version = "0.3.36", features = [
+time = { version = "0.3.47", features = [
     "serde-well-known",
     "formatting",
     "parsing",
     "macros",
 ] }
-tokio = { version = "1.38.0", features = ["full"] }
+tokio = { version = "1.38.2", features = ["full"] }
 toml = "0.8.14"
 uuid = { version = "1.10.0", features = ["serde", "v4"] }
 serde_urlencoded = "0.7.1"
 termcolor = "1.4.1"
 url = { version = "2.5.2", features = ["serde"] }
 tracing = "0.1.40"
-tracing-subscriber = { version = "0.3.18", features = ["json"] }
+tracing-subscriber = { version = "0.3.20", features = ["json"] }
 tracing-trace = { version = "0.1.0", path = "../tracing-trace" }
 tracing-actix-web = "0.7.11"
 build-info = { version = "1.7.0", path = "../build-info" }
